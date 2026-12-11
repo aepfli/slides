@@ -1,0 +1,8 @@
+node_modules/
+dist/
+.slidev/
+gh-pages/
+*.log
+.DS_Store
+.idea/
+.vscode/
