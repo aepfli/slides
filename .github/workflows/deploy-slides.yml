@@ -1,7 +1,7 @@
 name: Deploy Slides to GitHub Pages
 
 # Every deck lives in a directory named <YYYY-MM-DD>-<event>-presentation and is published at
-# https://schrottner.at/talks/<directory>/. A new deck needs no change here.
+# https://schrottner.at/slides/<directory>/. A new deck needs no change here.
 
 on:
   push:
