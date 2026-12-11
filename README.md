@@ -14,6 +14,7 @@ Each directory is the deck as it was shown at that event and is not updated afte
 | 2026-09-16 | Vienna DevOps & Security | Your Open Source Standard Is Just Another Lock-In | [slides](https://schrottner.at/slides/2026-09-16-vienna-devops-security-presentation/) · [source](2026-09-16-vienna-devops-security-presentation/) |
 | 2026-09-08 | Java User Group Nuremberg | Fun with Flags | [slides](https://schrottner.at/slides/2026-09-08-jug-nuremberg-presentation/) · [source](2026-09-08-jug-nuremberg-presentation/) |
 | 2026-09-03 | ContainerDays, Hamburg | Fun with Flags: How OpenFeature Solves Your Feature Flag Headaches | [slides](https://schrottner.at/slides/2026-09-03-containerdays-presentation/) · [source](2026-09-03-containerdays-presentation/) |
+| 2026-06-25 | offon Meetup, Vienna | Flip the Switch: Feature Flags and the Power of Open Standards | [slides](https://schrottner.at/slides/2026-06-25-offon-vienna-presentation/) · [source](2026-06-25-offon-vienna-presentation/) |
 | 2026-05-26 | JNation, Coimbra | Fun with Flags | [slides](https://schrottner.at/slides/2026-05-26-jnation-presentation/) · [source](2026-05-26-jnation-presentation/) |
 | 2026-05-06 | DevoxxUK, London | Fun with Flags: How OpenFeature Solves Your Feature Flag Headaches | [slides](https://schrottner.at/slides/2026-05-06-devoxx-uk-presentation/) · [source](2026-05-06-devoxx-uk-presentation/) |
 | 2026-04-29 | Java User Group Graz | Fun with Flags | [slides](https://schrottner.at/slides/2026-04-29-jug-graz-presentation/) · [source](2026-04-29-jug-graz-presentation/) |

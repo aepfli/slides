@@ -12,6 +12,7 @@ const EVENTS = {
   'jug-graz': 'Java User Group Graz',
   'devoxx-uk': 'DevoxxUK',
   'jnation': 'JNation',
+  'offon-vienna': 'offon Meetup Vienna',
   'containerdays': 'ContainerDays',
   'jug-nuremberg': 'Java User Group Nuremberg',
   'devoxx-belgium': 'Devoxx Belgium',
