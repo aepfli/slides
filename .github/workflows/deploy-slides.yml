@@ -50,6 +50,13 @@ jobs:
             (cd "$dir" && npm ci && npm run build -- --base "/$REPO/$dir/")
             mkdir -p "gh-pages/$dir"
             cp -r "$dir/dist/." "gh-pages/$dir/"
+            # One GoatCounter page view per visit, counted under the deck's own path whichever slide was opened.
+            tag="<script data-goatcounter=\"https://aepfli.goatcounter.com/count\" data-goatcounter-settings='{\"path\": \"/$REPO/$dir/\"}' async src=\"https://gc.zgo.at/count.js\"></script>"
+            for page in "gh-pages/$dir/index.html" "gh-pages/$dir/404.html"; do
+              [ -f "$page" ] || continue
+              sed -i "0,/<\/head>/s##$tag</head>#" "$page"
+              grep -q 'aepfli.goatcounter.com' "$page"
+            done
             echo "::endgroup::"
           done
 
