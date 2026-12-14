@@ -17,6 +17,7 @@ const EVENTS = {
   'jug-nuremberg': 'Java User Group Nuremberg',
   'devoxx-belgium': 'Devoxx Belgium',
   'amsterdam-jug': 'Amsterdam Java User Group',
+  'dotnet-linz': '.NET Meetup Linz',
   'vienna-devops-security': 'Vienna DevOps & Security',
   'kcd-sofia': 'KCD Sofia',
   'learnkube-day-salt-lake-city': 'LearnKube Day Salt Lake City',
