@@ -6,6 +6,7 @@ Each directory is the deck as it was shown at that event and is not updated afte
 
 | Date | Event | Talk | Deck |
 |---|---|---|---|
+| 2027-01-13 | .NET Meetup Linz | Fun with Flags, with C# examples | [slides](https://schrottner.at/slides/2027-01-13-dotnet-linz-presentation/) · [source](2027-01-13-dotnet-linz-presentation/) |
 | 2026-11-17 | Amsterdam Java User Group | Fun with Flags | [slides](https://schrottner.at/slides/2026-11-17-amsterdam-jug-presentation/) · [source](2026-11-17-amsterdam-jug-presentation/) |
 | 2026-11-09 | LearnKube Day, Salt Lake City | 42 ≠ 42.0 ≠ "42" | [slides](https://schrottner.at/slides/2026-11-09-learnkube-day-salt-lake-city-presentation/) · [source](2026-11-09-learnkube-day-salt-lake-city-presentation/) |
 | 2026-10-29 | Dutch Cloud Native Day, Utrecht | Stop Mutating, Start Adapting | [slides](https://schrottner.at/slides/2026-10-29-dutch-cloud-native-day-presentation/) · [source](2026-10-29-dutch-cloud-native-day-presentation/) |
